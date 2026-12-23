@@ -1,0 +1,26 @@
+HTML Meta Tags – Short Notes 
+Meta Tags ဆိုတာ Website အကြောင်း အချက်အလက်တွေကို Search Engine နဲ့ Browser တွေကို ဖော်ပြပေးတဲ့ HTML Tags တွေဖြစ်ပါတယ်။ <head> အတွင်းမှာ ရေးသားရပါတယ်။
+1. Description
+<meta name="description" content="My website overview">
+
+
+- Website အကြောင်း အကျဉ်းချုပ်ဖော်ပြရန် အသုံးပြုသည်။
+- Google Search Result မှာ ဖော်ပြနိုင်သည်။
+2. Keywords
+<meta name="keywords" content="HTML, CSS, JavaScript">
+
+
+- Website နဲ့ သက်ဆိုင်တဲ့ Keywords များ သတ်မှတ်ရန် အသုံးပြုသည်။
+- Google က Search Ranking အတွက် အသုံးမပြုပါ။
+3. Robots
+<meta name="robots" content="index, nofollow">
+
+
+- Search Engine Crawler ကို ညွှန်ကြားရန် အသုံးပြုသည်။
+- index = Page ကို Search Engine မှာ Index လုပ်ခွင့်ပြုသည်။
+- nofollow = Page ထဲက Links တွေကို Follow မလုပ်ရန် ညွှန်ကြားသည်။
+4. Author
+<meta name="author" content="Phyo">
+
+
+- Website ကို ရေးသားဖန်တီးသူရဲ့ အမည်ကို ဖော်ပြရန် အသုံးပြုသည်။
